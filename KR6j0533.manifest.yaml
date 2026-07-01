@@ -1,0 +1,45 @@
+canonical_identifier: bkk:krp/KR6j0533/v1
+canonical_location: https://kanripo.org/bkk/KR6j0533/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 諸星母陀羅尼經
+  identifiers:
+    alt_id:
+    - T21n1302
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T21/T21n1302.xml
+    old_id: T21n1302
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 甲
+  label: 甲
+  source_xml_id: wit1
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6j0533_000.yaml, hash: 'sha256:c09fb43a30c28816f74726b816fdb57c3a6dd84f7bcc2720c3dcbea534fc83aa'}
+  - {seq: 1, filename: KR6j0533_001.yaml, hash: 'sha256:1e90ddf66a44e6d562498b017ffb436fa59cd490b04332e3ec3f84c0a913959e'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6j0533_001.markers.yaml, hash: 'sha256:f55a329c3a357b545ed4507070c3961c75d4242ef731ac800e4c1cfedec7822d'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6j0533_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 1484
+  label: 諸星母陀羅尼經
+  type: juan
+  level: 1
+hash: sha256:8fe1094fe10f9db2869de925b9f2f52f62366dc1605e11352bc688b31cf64f24
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
