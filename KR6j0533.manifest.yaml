@@ -25,9 +25,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6j0533_000.yaml, hash: 'sha256:c09fb43a30c28816f74726b816fdb57c3a6dd84f7bcc2720c3dcbea534fc83aa'}
-  - {seq: 1, filename: KR6j0533_001.yaml, hash: 'sha256:1e90ddf66a44e6d562498b017ffb436fa59cd490b04332e3ec3f84c0a913959e'}
+  - {seq: 1, filename: KR6j0533_001.yaml, hash: 'sha256:2b0eae8b5254cbf7037a47676ad6fc9b77a5400317cd5fc233b10fcc7442d966'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6j0533_001.markers.yaml, hash: 'sha256:f55a329c3a357b545ed4507070c3961c75d4242ef731ac800e4c1cfedec7822d'}
+  - {seq: 0, role: markers, filename: assets/KR6j0533_000.markers.yaml, hash: 'sha256:2fa252d726d351c528b0655a4f54d88bb4e813fc755bd35605961ccb6386be2b'}
+  - {seq: 1, role: markers, filename: assets/KR6j0533_001.markers.yaml, hash: 'sha256:0823b847d60ba3445ffeb51caa06c19cdbbf385fedfa5fe2dd3a062526c2e689'}
 table_of_contents:
 - ref:
     seq: 1
@@ -39,7 +40,4 @@ table_of_contents:
   label: 諸星母陀羅尼經
   type: juan
   level: 1
-hash: sha256:8fe1094fe10f9db2869de925b9f2f52f62366dc1605e11352bc688b31cf64f24
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:5002c63502ae9562d1b1a20334d5fa3c4a9c704656c9a5a4289c8d2b4dfd4ce9
